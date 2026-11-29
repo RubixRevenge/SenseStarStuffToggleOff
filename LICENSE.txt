@@ -1,22 +1,60 @@
-MIT License
+SENSE STAR STUFF TOGGLE OFF
+SOURCE-AVAILABLE NONCOMMERCIAL LICENSE
 
-Copyright (c) 2026 Henry Wyckoff
+Copyright (c) 2026 InsaneGizzardSauce (RubixRevenge on GitHub)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This License applies only to a release that expressly identifies the Covered Materials as subject to this License. It does not alter the terms or permissions of any earlier release.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Covered Materials
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+“Covered Materials” means only the original Sense Star Stuff Toggle Off source code, compiled plugin, and project documentation in a release that expressly identifies them as covered by this License. Covered Materials do not include third-party materials, game assets, trademarks, or files governed by a separate license or notice. In particular, SFSE PluginAPI.h and its separate MIT license and copyright notice remain governed by that notice, which this License does not replace or modify.
 
+“Project Owner” means InsaneGizzardSauce (RubixRevenge on GitHub), only with respect to rights held by the Project Owner or authorized for the Project Owner to license.
+
+2. Earlier Releases and Existing Permissions
+
+This License does not revoke, narrow, or replace any permission validly granted under an earlier license. The earlier MIT distribution of Sense Star Stuff Toggle Off is identified by source commit 3ffc43b9c34c5e8045e676eae9cdf61b2d394963 and the original SenseStarStuffToggleOff.7z archive with SHA-256 A01DE415C8FA8FABCC8846EF78A5DD06D29E3441973ABEBF531426D88F58E2F1. Material recipients received under that MIT License remains subject to that grant. Recipients may continue exercising all rights validly granted under it, including rights to use, modify, distribute, sublicense, and sell covered material, subject to the MIT License’s terms. Nothing in this License claims to withdraw those rights, including for identical material included in a later release.
+
+3. Noncommercial Permissions
+
+Subject to this License, the Project Owner grants you a worldwide, nonexclusive, royalty-free permission to:
+
+(a) download, install, and use an officially distributed Covered Materials release for personal, noncommercial use;
+
+(b) inspect, copy, and modify the Covered Materials source code for noncommercial purposes;
+
+(c) make and share source-only forks, mirrors, modifications, and patches on GitHub or any other hosting or distribution service for noncommercial purposes, provided each copy or patch preserves applicable copyright, license, and third-party notices and identifies material changes;
+
+(d) submit noncommercial source modifications through pull requests or other contribution channels; and
+
+(e) compile and test the Covered Materials or modified versions privately for noncommercial purposes.
+
+These permissions allow source-only sharing and private builds. They do not authorize distributing compiled output or a mod package except as stated in section 4.
+
+4. Restrictions on Software Distribution and Commercial Use
+
+Without the Project Owner’s prior written permission, you may not redistribute, mirror, or re-upload the Covered Materials’ compiled plugin, a modified compiled plugin, or any mod package containing either, whether for payment or free of charge. The Project Owner may distribute official releases.
+
+You may not sell, paywall, commercially exploit, or bundle the Covered Materials or a software derivative of them with a paid product or service. You may not sell or commercially distribute a source modification or derivative version as software. These restrictions concern the Covered Materials and software derived from them. They do not prohibit ordinary gameplay videos, reviews, tutorials, streams, screenshots, or commentary that feature or discuss the mod, including monetized content, provided the content is not a means of distributing the compiled plugin or mod package in violation of this License.
+
+Nothing in this section restricts source-only sharing expressly permitted by section 3(c), or private compilation and testing permitted by section 3(e).
+
+5. Contributions
+
+Contributors retain copyright in their original contributions. Before a contribution is merged into an official project branch or included in an official release, the contributor must provide affirmative written confirmation in the pull request or another recorded project channel that they have the right to submit it and grant the permission below. Submission alone does not transfer ownership.
+
+For each contribution so confirmed and accepted, the contributor grants the Project Owner a worldwide, nonexclusive, royalty-free, perpetual and irrevocable permission to reproduce, use, modify, prepare derivative works from, compile, and distribute that contribution as part of official source and binary releases of the project. The contributor retains all other rights in the contribution. This grant does not authorize third parties to distribute compiled plugins or mod packages contrary to section 4. Contributions remain subject to any applicable third-party rights and notices, which the contributor must identify and preserve.
+
+6. Third-Party Rights and Notices
+
+This License grants no rights in Starfield, SFSE, Bethesda materials, or other third-party materials except to the extent an applicable third-party license grants them. Preserve all applicable copyright, license, and attribution notices. Do not imply that the Project Owner endorses a fork, patch, or modification without written authorization.
+
+7. Termination
+
+If you materially violate this License, the permissions it grants to you terminate automatically. The Project Owner may reinstate them by written permission. Termination does not affect rights previously granted to other recipients or permissions under earlier licenses.
+
+8. Disclaimer
+
+THE COVERED MATERIALS ARE PROVIDED “AS IS,” WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE PROJECT OWNER WILL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE COVERED MATERIALS OR THEIR USE.
+
+This is a source-available noncommercial freeware license, not an OSI-approved open-source license.
