@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SenseStarStuffToggleOff/SenseStarStuffToggleOff.vcxproj" />
+  <Project Path="SenseStarStuffToggleOff/Plugin.vcxproj">
+    <Build Project="false" Solution="*|x86" />
+  </Project>
+  <Project Path="tests/PowerPolicyTests.vcxproj" />
+</Solution>
