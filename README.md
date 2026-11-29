@@ -32,5 +32,8 @@ This project was developed with AI assistance under human project direction and 
 
 ## License
 
-The original project code is distributed under the MIT License to the extent the project owner holds the applicable rights. See [LICENSE.txt](LICENSE.txt) and the [SFSE PluginAPI.h notice](SFSE-PluginAPI-Notice.txt).
+This release is provided under the [Sense Star Stuff Toggle Off Source-Available Noncommercial License](LICENSE.txt). It allows personal noncommercial use, source inspection and noncommercial source sharing, private compilation and testing. Redistribution of compiled plugins or mod packages requires the Project Owner's prior written permission. Ordinary gameplay videos, reviews, tutorials, streams and commentary, including monetized content, are allowed under the license.
 
+The original v1.0.0 MIT distribution remains governed by its MIT grant. This revision does not revoke or narrow rights already granted for that distribution, including for identical material. The original source commit was `3ffc43b9c34c5e8045e676eae9cdf61b2d394963`; the original archive SHA-256 was `A01DE415C8FA8FABCC8846EF78A5DD06D29E3441973ABEBF531426D88F58E2F1`. See [Licensing history](docs/LICENSING.md).
+
+The separate SFSE `PluginAPI.h` MIT notice is included as [SFSE-PluginAPI-Notice.txt](SFSE-PluginAPI-Notice.txt) and remains unchanged.
