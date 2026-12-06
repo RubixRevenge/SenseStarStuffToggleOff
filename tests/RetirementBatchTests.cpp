@@ -100,7 +100,7 @@ bool RunRetirementBatchTests()
 
     CancellationVisualSet<2> rosterOwners;
     check(rosterOwners.Begin(17, 1) && rosterOwners.Begin(18, 1) &&
-        !rosterOwners.Begin(19, 1), "Whole-roster ownership is bounded and fails closed on overflow");
+        !rosterOwners.Begin(19, 1), "Bounded visual ownership rejects overflow");
     rosterOwners.Observe(0x1000, 17, 1);
     rosterOwners.Observe(0x2000, 18, 1);
     check(rosterOwners.Confirm(17, 1, true, 500) && rosterOwners.Confirm(18, 1, true, 500) &&

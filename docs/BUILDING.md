@@ -14,7 +14,7 @@ $sfseInclude = 'C:\path\to\sfse\src'
 MSBuild SenseStarStuffToggleOff.slnx /t:Build /p:Configuration=Release /p:Platform=x64 "/p:SfseInclude=$sfseInclude"
 ```
 
-The `tests/PowerPolicyTests.vcxproj` project builds the engine-independent policy and retirement regression tests. The plugin project is a utility project when `SfseInclude` is not supplied; it becomes the DLL build when the SFSE header path is set.
+The `tests/PowerPolicyTests.vcxproj` project builds the engine-independent Power policy and retirement regression tests. Controlled inputs exercise policy decisions, ownership checks, bounded capacity and rejection paths. Recipient discovery and rendered highlight removal in Starfield require separate gameplay evidence. The plugin project is a utility project when `SfseInclude` is not supplied; it becomes the DLL build when the SFSE header path is set.
 
 No external game binaries, SFSE binaries, or game audio assets are bundled. See [third-party notice](../SFSE-PluginAPI-Notice.txt).
 

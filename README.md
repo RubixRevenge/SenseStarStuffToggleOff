@@ -4,7 +4,9 @@ A Starfield Script Extender (SFSE) plugin that lets the configured Power control
 
 ## Behavior
 
-Cast Sense Star Stuff with your configured Power control. Press that control again while the effect is active to request cancellation. When the engine accepts cancellation, the plugin plays the game's existing release sound once and requests prompt cleanup of player-owned Sense Star Stuff highlights. Native engine cleanup remains authoritative. Gameplay validation confirmed the expected cue and prompt whole-roster disappearance; rendered timing was observed qualitatively, not frame-measured.
+Cast Sense Star Stuff to locate enemies. After combat, press your configured **Power** control again to clear remaining highlights from supported NPCs, especially followers. When the engine accepts cancellation, the plugin plays the existing release sound once. Native engine cleanup remains authoritative.
+
+**Known limitation:** Dynamically generated crowd NPCs can remain highlighted after cancellation. Later instrumented gameplay trials observed this in New Atlantis and Neon.
 
 ## Requirements
 
@@ -18,7 +20,7 @@ Download `SenseStarStuffToggleOff.7z`. Its `SFSE` directory contains the plugin.
 
 ## Validation and limitations
 
-The production build passed user-led checks for ordinary controller activation and cancellation, rapid and repeated cancellation, below-cost cancellation, the default keyboard Power control, ordinary Void Form activation, and a ten-cycle Wand-active check. The expected sound and prompt whole-roster visual cleanup were observed; no crash was reported. These are qualitative observations.
+The production build passed user-led checks for ordinary controller activation and cancellation, rapid and repeated cancellation, below-cost cancellation, the default keyboard Power control, ordinary Void Form activation, and a ten-cycle Wand-active check. Henry reported the expected cue and prompt disappearance of the highlights observed during the production checks. In a separate controlled diagnostic trial, Andreja and the other visible recipients cleared. These observations were qualitative, and no crash was reported during the production checks. See the [validation record](docs/VALIDATION.md) for evidence boundaries.
 
 MO2 compatibility, actual remapped-input combinations, and broader coverage across unrelated powers have not been established. Do not infer a numerical rendered-latency guarantee from the gameplay observations.
 
